@@ -1,4 +1,5 @@
-# Whip or pray at your agent so that it can run faster. Hope so!
+# Whip or pray at your agent so that it can run faster.
+Hope so!
 ```powershell
 pip install pillow
 python agent-whip.py
