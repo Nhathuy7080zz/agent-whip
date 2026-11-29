@@ -3,4 +3,4 @@
 pip install pillow
 python agent-whip.py
 ```
-# Ctrl + 1/2/3 to change tool.
+## Ctrl + 1/2/3 to change tool.
